@@ -1,4 +1,6 @@
-<h1 align="center">👋 Hey there, I'm Tambu Lih Junior 🚀</h1>
+<a href="https://tambulih.dev"><img src="./header.svg" width="100%" alt="Tambu Lih Junior (Xarckeys) · Software Engineer · Mobile, DevOps, Web &amp; Back-end" /></a>
+
+<h2 align="center">👋 Hey there, I'm Tambu Lih Junior 🚀</h2>
 
 <p align="center">
   📱 Mobile Engineer | ⚙️ DevOps | 🌐 Web & Back-end | aka <b>Xarckeys</b><br>
@@ -39,6 +41,14 @@
   <a href="https://www.upwork.com/freelancers/~01601c7dd5857d5bb8"><img src="https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"/></a>
   <a href="mailto:tambulih123@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 </div>
+
+---
+
+### 🐍 Contribution Snake
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LIH-Jr/LIH-Jr/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/LIH-Jr/LIH-Jr/output/snake.svg" alt="Snake eating my contribution graph" width="100%" />
+</picture>
 
 ---
 

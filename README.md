@@ -28,10 +28,7 @@
 
 ### 🧩 Tech Stack & Tools
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,apple,swift" alt="Mobile" /><br>
-  <img src="https://skillicons.dev/icons?i=githubactions,docker,linux,cloudflare,vercel" alt="DevOps" /><br>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,nestjs,laravel" alt="Web and back-end" /><br>
-  <img src="https://skillicons.dev/icons?i=firebase,supabase,mysql,postgres,redis" alt="Data" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,apple,swift,githubactions,docker,linux,cloudflare,vercel,react,nextjs,ts,nestjs,laravel,firebase,supabase,mysql,postgres,redis&perline=10" alt="Mobile, DevOps, Web and Back-end tools" />
 </div>
 
 ---

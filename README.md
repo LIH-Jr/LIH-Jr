@@ -26,12 +26,6 @@
 
 ---
 
-### ⚡ Recent Activity
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
-
----
-
 ### 🧩 Tech Stack & Tools
 <div align="center">
   <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,apple,swift" alt="Mobile" /><br>

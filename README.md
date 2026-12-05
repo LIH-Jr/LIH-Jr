@@ -11,7 +11,7 @@
 ---
 
 ### 🧠 About Me
-- 📱 Lead developer on **Errandia**, **VamVam**, **DadaDing** and **VamVam Payroll**
+- 📱 Lead mobile developer on **Errandia**, **VamVam**, **DadaDing** and **VamVam Payroll**
 - ⚙️ I build the pipelines: **GitHub Actions, Fastlane, Shorebird, Xcode Cloud, Docker**
 - 🚀 Every push to `main` ships to the stores; `patch` ships an over-the-air fix
 - 💬 Ask me about **Flutter, mobile releases, CI/CD or back-end APIs**

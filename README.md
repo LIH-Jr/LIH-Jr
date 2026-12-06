@@ -4,7 +4,7 @@
 
 <p align="center">
   📱 Mobile Engineer | ⚙️ DevOps | 🌐 Web & Back-end | aka <b>Xarckeys</b><br>
-  <b>4+ apps live</b> on the App Store & Google Play, shipped through CI/CD pipelines I build and run.<br>
+  <b>5+ apps live</b> on the App Store & Google Play, shipped through CI/CD pipelines I build and run.<br>
   🔗 <a href="https://tambulih.dev"><b>tambulih.dev</b></a>
 </p>
 
